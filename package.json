@@ -1,0 +1,23 @@
+{
+  "name": "smart-doc-agent",
+  "version": "1.0.0",
+  "description": "基于OpenClaw的智能文档生成Agent系统",
+  "main": "dist/index.js",
+  "author": "",
+  "license": "MIT",
+  "keywords": ["documentation", "ai-agent", "code-analysis", "openai", "typescript"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
